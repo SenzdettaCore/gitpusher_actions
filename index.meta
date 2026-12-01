@@ -72,7 +72,7 @@ action: "ruby/vscode_settings" {
 
 action: "ruby/plcreplace" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/plcreplace.tar.xz"
-    version: "v0.1.20261201"
-    hash: "24a3b4266934a65c498968b82fe04831e6452f559143c126a119c9d991aeda12"
+    version: "v0.1.20261202"
+    hash: "f18626ec11308d6029c469f2156e23487b4a683311c7dc52bb06d0561ee2bedc"
 }
 
