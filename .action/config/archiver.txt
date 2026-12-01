@@ -10,3 +10,4 @@ ruby/moregen
 ruby/iugen
 ruby/readmegen
 ruby/vscode_settings
+ruby/plcreplace
