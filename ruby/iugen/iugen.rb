@@ -140,7 +140,7 @@ end
 repo = File.basename(project)
 command = repo.downcase
 
-install_usage = "git clone https://#{project}\nbash #{repo}/install.sh # <options...>"
+install_usage = "git clone https://#{project} --depth 1\nbash #{repo}/install.sh --home $HOME # <options...>"
 uninstall_usage = "#{command} --selfuninstall # <options...>"
 
 install_opts = cfg.fetch("Section: Installation", {})

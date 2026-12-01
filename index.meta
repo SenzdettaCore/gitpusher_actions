@@ -54,8 +54,8 @@ action: "ruby/moregen" {
 
 action: "ruby/iugen" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/iugen.tar.xz"
-    version: "v0.1.20261119"
-    hash: "60543c7daff74a9a985111699f16a1d0a02eedaac8a4315838225ea6e1d0bd24"
+    version: "v0.1.20261201"
+    hash: "7ba811f3223bccc0bb7d514b6866d03e97db2916a7d60ff7cb107816905f9a5a"
 }
 
 action: "ruby/readmegen" {
