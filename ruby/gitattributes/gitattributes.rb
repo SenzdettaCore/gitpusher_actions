@@ -23,7 +23,6 @@ OUTPUT = File.join(ROOT, ".gitattributes").freeze
 
 CONTENT = <<~EOS.chomp
     .action/** linguist-vendored
-    .artifact/** linguist-vendored
     .blsys/** linguist-vendored
     .vscode/** linguist-vendored
 

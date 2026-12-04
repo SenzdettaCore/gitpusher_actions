@@ -12,8 +12,8 @@ action: "ruby/gitignore" {
 
 action: "ruby/gitattributes" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/gitattributes.tar.xz"
-    version: "v0.1.20261119"
-    hash: "bbc0c444df71ce97e551a70875a7502edb6fb04cd1e4b5a698129dfd89408fff"
+    version: "v0.1.20261204"
+    hash: "59ec5f1ba2501600c9150d205f6bb00cbd070a82f76dd396f5ee2cccf722d42e"
 }
 
 action: "ruby/whymd" {
